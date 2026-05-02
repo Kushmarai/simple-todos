@@ -1,0 +1,30 @@
+/* Write your CSS here */
+.list-item {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+  margin: 12px;
+}
+.title {
+  font-size: 20px;
+  font-family: 'Roboto';
+  color: #000000;
+  text-align: left;
+  margin: 12px;
+}
+.delete-button {
+  border: solid 1px #ff0b37;
+  cursor: pointer;
+  outline: none;
+  border-radius: 6px;
+  padding: 8px;
+  color: #ff0b37;
+  font-family: 'Roboto';
+  font-size: 15px;
+  text-align: center;
+  background-color: #ffffff;
+  width: 100px;
+  margin: 12px;
+}
